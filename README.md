@@ -1,27 +1,32 @@
 # Alam Sher
 
-**AI Engineer | Agentic AI, GenAI & RAG | AI Agents, LLM Apps & Automation**
+**AI Engineer**
 
-I build practical AI systems: multi-agent workflows, retrieval-augmented generation (RAG), voice agents, and LLM-powered automation for real business use cases.
+I build RAG chatbots, AI agents and workflow automation for business use cases. My focus is practical systems with clear scope, human approval where it matters, and documentation that makes handover straightforward.
 
-- Based in Lahore, Pakistan
-- AI Business Transformation Intern
-- Open to AI engineering and automation work
+Based in Lahore, Pakistan. Open to AI engineering and automation work.
 
-## Stack
+## Expertise
 
-LangGraph · CrewAI · LiveKit · n8n · MCP · A2A · A2UI · Python · FastAPI · RAG · LLMs
+Generative AI, LLM applications, retrieval augmented generation (RAG), AI agents, LangChain, LangGraph, Python, FastAPI, prompt engineering, API integration and workflow automation.
 
-## Featured projects
+I also build mobile interfaces with Flutter when an AI product needs an app frontend.
 
-- [Corpovia](https://github.com/zyan-web/corpovia) — Live multi-agent company simulation with A2A-style delegation, MCP-style tool registry, AG-UI-style events and A2UI-style surfaces as local reference patterns, on demo data.
-- [Ai-Healthcare-Assistant](https://github.com/zyan-web/Ai-Healthcare-Assistant) — AI healthcare assistant.
-- [livekit-voice-agent](https://github.com/zyan-web/livekit-voice-agent) — Real-time voice agent with LiveKit.
-- [rag-document-qa](https://github.com/zyan-web/rag-document-qa) — Document question answering with RAG.
-- [sentiment-intelligence-api](https://github.com/zyan-web/sentiment-intelligence-api) — Sentiment analysis API.
-- Email Sync and Safir-e-Quran — AI automation and Islamic knowledge projects.
+## Selected work
 
-## Work with me
+**[Corpovia](https://github.com/zyan-web/corpovia)**
+A multi agent company simulation prototype. A manager agent coordinates department agents for sales, inventory, production, marketing, support and finance, with human approval before announcements are sent. It runs on demo data.
 
-- Fiverr: https://www.fiverr.com/alamsher6252
-- GitHub: https://github.com/zyan-web
+**[AI Healthcare Assistant](https://github.com/zyan-web/Ai-Healthcare-Assistant)**
+A prototype healthcare assistant built to explore conversational support workflows. It is not a medical device and does not replace professional medical advice.
+
+**[AI Engineering Chatbot](https://github.com/zyan-web/AI-Engineering-chatbot)**
+A chatbot prototype for answering engineering questions from a defined knowledge base.
+
+## How I work
+
+I start with the workflow and the data, define a small testable scope, build the system, check it against realistic cases, and document how to run and maintain it.
+
+## Connect
+
+[Fiverr](https://www.fiverr.com/alamsher6252) · [LinkedIn](https://www.linkedin.com/in/alamwazir)

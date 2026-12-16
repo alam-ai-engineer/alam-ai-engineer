@@ -14,13 +14,13 @@ I also build mobile interfaces with Flutter when an AI product needs an app fron
 
 ## Selected work
 
-**[Corpovia](https://github.com/zyan-web/corpovia)**
+**[Corpovia](https://github.com/alam-ai-engineer/corpovia)**
 A multi agent company simulation prototype. A manager agent coordinates department agents for sales, inventory, production, marketing, support and finance, with human approval before announcements are sent. It runs on demo data.
 
-**[AI Healthcare Assistant](https://github.com/zyan-web/Ai-Healthcare-Assistant)**
+**[AI Healthcare Assistant](https://github.com/alam-ai-engineer/Ai-Healthcare-Assistant)**
 A prototype healthcare assistant built to explore conversational support workflows. It is not a medical device and does not replace professional medical advice.
 
-**[AI Engineering Chatbot](https://github.com/zyan-web/AI-Engineering-chatbot)**
+**[AI Engineering Chatbot](https://github.com/alam-ai-engineer/AI-Engineering-chatbot)**
 A chatbot prototype for answering engineering questions from a defined knowledge base.
 
 ## How I work
